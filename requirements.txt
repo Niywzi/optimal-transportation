@@ -1,0 +1,9 @@
+# Python 3.11
+numpy>=1.24,<2
+# I used HiGHS through CVXPY's SciPy interface in E(a).
+scipy==1.13.1
+cvxpy==1.6.5
+jupyterlab>=3.6
+ipykernel>=6
+# I used Matplotlib for the figure in E(b).
+matplotlib>=3.7,<4
